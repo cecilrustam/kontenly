@@ -276,10 +276,7 @@ export default function App() {
 
       {route === 'landing' && (
         <LandingPage
-          onGoRegister={() => navigate('register')}
-          onGoLogin={() => navigate('login')}
-          isAuthenticated={Boolean(user)}
-          onGoDashboard={() => navigate('dashboard')}
+          onTryApp={() => navigate(user ? 'dashboard' : 'register')}
         />
       )}
 
